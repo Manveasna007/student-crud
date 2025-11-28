@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student CRUD</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: "Noto Sans Khmer", sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 p-8">
+
+  <div class="max-w-4xl mx-auto bg-white p-6 rounded-xl shadow-lg">
+    <h1 class="text-3xl font-bold text-blue-600 mb-6">Student CRUD (Google Sheets API)</h1>
+
+    <!-- Form -->
+    <div class="grid grid-cols-2 gap-4 mb-6">
+      <input id="id" class="border p-2 rounded" placeholder="ID" />
+      <input id="firstName" class="border p-2 rounded" placeholder="First Name" />
+      <input id="lastName" class="border p-2 rounded" placeholder="Last Name" />
+      <input id="email" class="border p-2 rounded" placeholder="Email" />
+    </div>
+
+    <div class="flex gap-4 mb-6">
+      <button onclick="addStudent()" class="bg-green-600 text-white px-4 py-2 rounded">Add</button>
+      <button onclick="updateStudent()" class="bg-yellow-500 text-white px-4 py-2 rounded">Update</button>
+      <button onclick="deleteStudent()" class="bg-red-600 text-white px-4 py-2 rounded">Delete</button>
+      <button onclick="loadStudents()" class="bg-blue-600 text-white px-4 py-2 rounded">Refresh</button>
+    </div>
+
+    <!-- Table -->
+    <div class="overflow-x-auto">
+      <table class="w-full border rounded">
+        <thead>
+          <tr class="bg-gray-200">
+            <th class="border p-2">ID</th>
+            <th class="border p-2">First Name</th>
+            <th class="border p-2">Last Name</th>
+            <th class="border p-2">Email</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
