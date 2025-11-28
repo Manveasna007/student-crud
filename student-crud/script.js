@@ -1,5 +1,5 @@
-const SHEET_ID = "YOUR_SHEET_ID";
-const API_KEY = "YOUR_API_KEY";
+const SHEET_ID = "1S26LuAT5ivxq2kItg3Ic2B4DWoRMttufgHaBGDBiP7s";
+const API_KEY = "AIzaSyBQSvLKNhyAmWWeri20Lr08qAeDobeXh2A";
 const RANGE = "Students!A1:D1000";
 
 const BASE_URL = `https://sheets.googleapis.com/v4/spreadsheets/${SHEET_ID}/values/${RANGE}`;
@@ -69,3 +69,4 @@ async function deleteStudent() {
 }
 
 loadStudents();
+
